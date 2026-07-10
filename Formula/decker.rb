@@ -1,7 +1,7 @@
 class Decker < Formula
   desc "Markdown to reveal.js slide decks, HTML pages, and handouts"
   homepage "https://github.com/decker-edu/decker"
-  version "0.14.0-rc3"
+  version "0.14.0-rc4"
   license "GPL-3.0-or-later"
 
   # External programs Decker shells out to for full functionality
@@ -16,15 +16,15 @@ class Decker < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/decker-edu/decker/releases/download/v0.14.0-rc3/decker-v0.14.0-rc3-macOS-ARM64"
-      sha256 "367a0af8e7dafc44ad6b1a321f3edf863fc9d602315578687621360946efaad0"
+      url "https://github.com/decker-edu/decker/releases/download/v0.14.0-rc4/decker-v0.14.0-rc4-macOS-ARM64"
+      sha256 "b3d55a1dc8a081853d0761128789b4ca4133b62e0ade958a480e674cdd90fa73"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/decker-edu/decker/releases/download/v0.14.0-rc3/decker-v0.14.0-rc3-Linux-X64"
-      sha256 "09c5ecf708f2085a2f35705f9dffc83df78c146a3ca97c751827357771d5d1b3"
+      url "https://github.com/decker-edu/decker/releases/download/v0.14.0-rc4/decker-v0.14.0-rc4-Linux-X64"
+      sha256 "e5ba791b18336aab61811e162f8630e86d2964105a2e07b2a7204139e4261140"
     end
   end
 
