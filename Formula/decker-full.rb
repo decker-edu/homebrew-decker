@@ -1,9 +1,9 @@
 class DeckerFull < Formula
   desc "Decker plus all optional external tools (TeX Live, whisper, ...)"
   homepage "https://github.com/decker-edu/decker"
-  url "https://github.com/decker-edu/decker/archive/refs/tags/v0.15.0-rc1.tar.gz"
-  sha256 "06d6d470ae8a7d6e49f97af8d96e0a5828bd0753c3b1845ed4688576816c1601"
-  version "0.15.0-rc1"
+  url "https://github.com/decker-edu/decker/archive/refs/tags/v0.15.0-rc2.tar.gz"
+  sha256 "aecd64163a3888d31b2b4110623a75e288c87411b7939286eb665e790887023e"
+  version "0.15.0-rc2"
   license "GPL-3.0-or-later"
 
   # Everything the default tier pulls in (binary + common tools).

@@ -1,20 +1,20 @@
 class DeckerNaked < Formula
   desc "Decker binary only, without any external tools"
   homepage "https://github.com/decker-edu/decker"
-  version "0.15.0-rc1"
+  version "0.15.0-rc2"
   license "GPL-3.0-or-later"
 
   on_macos do
     on_arm do
-      url "https://github.com/decker-edu/decker/releases/download/v0.15.0-rc1/decker-v0.15.0-rc1-macOS-ARM64"
-      sha256 "593223b0845c038ac6aabaa32293664a6f39d2105c844f84e8a9afde63b53b82"
+      url "https://github.com/decker-edu/decker/releases/download/v0.15.0-rc2/decker-v0.15.0-rc2-macOS-ARM64"
+      sha256 "22d07aa4e5bcb11c7c080aacd8894f130ca53b30e88de63ce79e3e46088c3274"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/decker-edu/decker/releases/download/v0.15.0-rc1/decker-v0.15.0-rc1-Linux-X64"
-      sha256 "a82b4a1435aaa8942d24581a78f4a7525b103de295206b3d0a6b4a2152e355d9"
+      url "https://github.com/decker-edu/decker/releases/download/v0.15.0-rc2/decker-v0.15.0-rc2-Linux-X64"
+      sha256 "0cb35ca51ca751eb304c062cde8c516d124e8947d6b30230d508bda2e0755bca"
     end
   end
 
